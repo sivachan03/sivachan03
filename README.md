@@ -1,12 +1,10 @@
 <div align="center">
 
-# Siva Chandran S
+<img src="assets/hero.gif" alt="Siva Chandran S — AI Full Stack Developer, Backend Engineering and AI Automation. Bengaluru, India." width="100%" />
 
 ### AI Full Stack Developer · Backend Engineering · AI Automation
 
 Building intelligent, secure web and mobile applications — from APIs and databases to AI-powered workflows.
-
-**Bengaluru, India**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sivachan03)
 [![Email](https://img.shields.io/badge/Email-Contact-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:sivachandrangsenthil@gmail.com)
@@ -39,6 +37,10 @@ My interests focus on building maintainable backend systems, integrating large l
 
 ## Technical Skills
 
+<div align="center">
+  <img src="assets/toolkit.gif" alt="Technology toolkit: backend, AI and LLM, data and cloud, web and mobile" width="100%" />
+</div>
+
 | Area | Technologies |
 | :--- | :--- |
 | **Backend & APIs** | ![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-334155?style=flat-square&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-334155?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-334155?style=flat-square&logo=nodedotjs&logoColor=white) <br>REST APIs, microservice integration, RBAC, real-time communication |
@@ -69,13 +71,7 @@ An agentic workflow platform with document retrieval, AI agents, tool integratio
 
 A natural-language-to-workflow system that generates n8n workflows using LLMs and semantic retrieval.
 
-```mermaid
-flowchart TD
-    A["Natural language request"] --> B["Retrieve relevant node definitions"]
-    B --> C["Generate workflow with LLM"]
-    C --> D["Workflow JSON"]
-    D --> E["Save via n8n API"]
-```
+<img src="assets/workflow.gif" alt="Workflow: user request → RAG retrieval → LLM generation → save through n8n API" width="100%" />
 
 - Retrieved relevant node definitions from 100K+ lines of workflow JSON to keep LLM input around 12K tokens.
 - Developed REST APIs for workflow creation, editing and deployment.
@@ -162,6 +158,26 @@ Wrote T-SQL queries, stored procedures and data reports using Microsoft SQL Serv
 
 ## GitHub Activity
 
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=sivachan03&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d152a&amp;title_color=5beaed&amp;icon_color=a484ff" alt="GitHub statistics" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivachan03&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d152a&amp;title_color=5beaed" alt="Top repository languages" width="44%" />
+
+<img src="https://streak-stats.demolab.com?user=sivachan03&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D152A&amp;ring=5BEAED&amp;fire=A484FF&amp;currStreakLabel=5BEAED" alt="GitHub contribution streak" width="72%" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sivachan03&amp;bg_color=0d152a&amp;color=5beaed&amp;line=a484ff&amp;point=ffffff&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+
+</div>
+
+### Animated Contribution Snake
+
+<!-- Generated automatically by .github/workflows/contribution-snake.yml. Run it once after uploading. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sivachan03/sivachan03/profile-animation/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sivachan03/sivachan03/profile-animation/github-snake.svg" />
+  <img alt="Animated snake generated from my GitHub contribution graph" src="https://raw.githubusercontent.com/sivachan03/sivachan03/profile-animation/github-snake.svg" width="100%" />
+</picture>
+
 [Repositories](https://github.com/sivachan03?tab=repositories) · [Contribution activity](https://github.com/sivachan03#contribution-activity)
 
 ## Connect
@@ -170,3 +186,7 @@ I enjoy discussing backend architecture, AI automation, full-stack development a
 
 **[LinkedIn](https://linkedin.com/in/sivachan03)** · **[Email](mailto:sivachandrangsenthil@gmail.com)** · **[GitHub](https://github.com/sivachan03)**
 
+
+<div align="center">
+  <img src="assets/footer.gif" alt="Build. Integrate. Automate." width="100%" />
+</div>
