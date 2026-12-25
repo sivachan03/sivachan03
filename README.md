@@ -2,15 +2,13 @@
 
 <img src="assets/hero.gif" alt="Siva Chandran S — AI Full Stack Developer, Backend Engineering and AI Automation. Bengaluru, India." width="100%" />
 
-### AI Full Stack Developer · Backend Engineering · AI Automation
-
 Building intelligent, secure web and mobile applications — from APIs and databases to AI-powered workflows.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sivachan03)
 [![Email](https://img.shields.io/badge/Email-Contact-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:sivachandrangsenthil@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Repositories-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/sivachan03?tab=repositories)
 
-[About](#about-me) · [Skills](#technical-skills) · [Projects](#featured-projects) · [Experience](#work-experience) · [Education](#education--certifications)
+[About](#about-me) · [Skills](#technical-skills) · [Projects](#featured-projects) · [Experience](#work-experience) · [Education](#education--certifications) · [Activity](#github-activity)
 
 </div>
 
@@ -98,6 +96,8 @@ A natural-language-to-workflow system that generates n8n workflows using LLMs an
 
 ## Work Experience
 
+<img src="assets/career.gif" alt="Career timeline: database and training, full stack development, AI automation, current full stack and AI" width="100%" />
+
 ### Full Stack Developer — Engen Consulting & Business Solutions Pvt. Ltd.
 
 **Jul 2026 – Present** · Bengaluru, India
@@ -160,14 +160,11 @@ Wrote T-SQL queries, stored procedures and data reports using Microsoft SQL Serv
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sivachan03&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d152a&amp;title_color=5beaed&amp;icon_color=a484ff" alt="GitHub statistics" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sivachan03&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d152a&amp;title_color=5beaed" alt="Top repository languages" width="44%" />
-
-<img src="https://streak-stats.demolab.com?user=sivachan03&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D152A&amp;ring=5BEAED&amp;fire=A484FF&amp;currStreakLabel=5BEAED" alt="GitHub contribution streak" width="72%" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sivachan03&amp;bg_color=0d152a&amp;color=5beaed&amp;line=a484ff&amp;point=ffffff&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+<img src="https://raw.githubusercontent.com/sivachan03/sivachan03/profile-animation/github-dashboard.svg" alt="Daily public GitHub repository, follower, star, fork and language dashboard" width="100%" />
 
 </div>
+
+The dashboard uses public GitHub API data and refreshes daily. It appears after the first successful workflow run.
 
 ### Animated Contribution Snake
 
